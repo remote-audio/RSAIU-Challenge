@@ -41,3 +41,67 @@
 .tracks .section-top h2 em{display:inline-block;font-size:.62em;line-height:1.15;margin-top:10px}
 .collage-left{background-size:auto 100%!important;background-position:left center!important}.image-node .signal-image{transform:scale(1.1)!important}
 @media(max-width:800px){.collage-left{background-size:auto 100%!important;background-position:left center!important}.image-node .signal-image{transform:scale(1.1)!important}}
+/* Classic layout, shorter copy and larger, consistent reading sizes. */
+body{font-size:20px}
+.copy,.section-intro,.news-item p,.track-card p,.track-card li,.data-panel p{font-size:20px;line-height:1.7}
+.copy .large{font-size:28px;line-height:1.5}
+.hero-description{font-size:24px;line-height:1.6}
+.btn,.hero-buttons .btn,.submit-row .btn,.text-link,.card-link,.resources .resource b,.resource-grid-five .resource b{font-size:20px;line-height:1.4}
+.hero-buttons .btn{min-height:60px;padding:14px 16px}
+.hero-buttons{max-width:840px}.hero-copy{max-width:850px}.hero-inner{padding-bottom:75px}
+.news-item h3{font-size:28px}.news-item{min-height:285px}
+.data-panel table{font-size:20px}.data-panel th{font-size:16px}
+.data-stats span,.panel-head span,.license-note,.resources .resource small,.resource-grid-five .resource small,.submit-row small{font-size:17px;line-height:1.55}
+.panel-head h3{font-size:28px}.data-panel p{min-height:100px}
+.section-label,.news-kind,.news-item time,.timeline-row time,.signal-label,.track-top,.callout{font-size:17px}
+.timeline-row h3{font-size:26px}.timeline-row p{font-size:19px}
+.resources .resource{min-height:130px}.resources .resource b{overflow-wrap:normal}.resource-grid-five .resource small{margin-top:9px}
+@media(max-width:1100px){.hero-visual{opacity:.35;pointer-events:none}.hero-buttons{max-width:820px}}
+@media(max-width:800px){
+ .copy,.section-intro,.news-item p,.track-card p,.track-card li,.data-panel p{font-size:18px;line-height:1.65}
+ .copy .large{font-size:23px}.hero-description{font-size:20px}
+ .btn,.hero-buttons .btn,.submit-row .btn,.text-link,.card-link,.resources .resource b,.resource-grid-five .resource b{font-size:20px}
+ .hero-buttons .btn{min-height:62px;padding:12px}.hero-inner{padding-bottom:70px}.hero-visual{display:none}.hero{overflow:hidden}
+ .news-item{min-height:0}.news-item h3{font-size:25px}.data-panel p{min-height:0}.data-panel table{font-size:17px}.data-panel th{font-size:15px}
+ .data-stats span,.panel-head span,.license-note,.resources .resource small,.resource-grid-five .resource small,.submit-row small{font-size:16px}
+ .section-label,.news-kind,.news-item time,.timeline-row time,.signal-label,.track-top,.callout{font-size:15px}
+ .timeline-row h3{font-size:22px}.timeline-row p{font-size:18px}
+ .resource-grid-five{grid-template-columns:1fr!important}.resources .resource{min-height:100px}.resources .resource-badge{flex-shrink:0}.resources .resource>div{min-width:0}
+ .section-top h2{white-space:normal}.section h2{overflow-wrap:break-word}.panel-head{gap:12px;flex-wrap:wrap}
+}
+@media(max-width:420px){.hero-buttons{grid-template-columns:1fr}.hero-buttons .btn{justify-content:flex-start;padding-left:18px}.hero h1{font-size:clamp(36px,10vw,45px)}.hero .eyebrow{font-size:16px}.data-panel{padding:20px}.data-panel th,.data-panel td{padding-left:5px;padding-right:5px}.signal-flow{gap:6px}.signal-node .signal-label{font-size:11px}.signal-top{gap:8px}.signal-node{padding:10px 5px}}
+/* Keep the opening action labels on one line, with wider desktop columns. */
+.hero-buttons{max-width:1020px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.hero-copy{max-width:1020px}
+.hero-buttons .btn{white-space:nowrap;min-width:0;padding-left:20px;padding-right:20px}
+@media(max-width:1100px){.hero-buttons{grid-template-columns:repeat(2,minmax(0,1fr));max-width:780px}}
+@media(max-width:650px){.hero-buttons{grid-template-columns:1fr;max-width:420px}.hero-buttons .btn{justify-content:center}}
+.hero-visual .label-b{left:auto;right:0;bottom:13px;text-align:right}
+/* Give the floating radar more clearance from the opening actions. */
+@media(min-width:801px){.hero .hero-visual{right:calc(3% - 60px)}}
+
+/* Compact overview and dataset panels after copy edits. */
+.intro{padding-top:48px;padding-bottom:48px}
+.intro .split{align-items:start;gap:65px;grid-template-columns:1fr 1.25fr}
+.intro h2{font-size:clamp(38px,4.4vw,62px);white-space:nowrap}
+.intro .copy{display:block;padding-top:0}
+.intro .copy p{margin-top:0;margin-bottom:18px}
+.intro .copy .callout{margin-top:22px}
+.intro .signal-card{margin-top:26px}
+.dataset .data-panel table{margin-top:24px}
+@media(max-width:800px){.intro{padding-top:38px;padding-bottom:38px}.intro .split{grid-template-columns:1fr;gap:24px}.intro h2{font-size:clamp(28px,7.8vw,46px)}.intro .copy .callout{margin-top:18px}}
+
+/* Align the overview columns, with upper copy and a bottom-anchored community block. */
+.intro .split{align-items:stretch}
+.intro .copy{display:grid;grid-template-rows:minmax(min-content,60%) auto;align-content:space-between;row-gap:24px}
+.intro .about-paragraphs{display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.intro .copy p{margin:0}
+.intro .copy .callout{margin-top:0;align-self:end}
+@media(max-width:800px){.intro .copy{display:block}.intro .about-paragraphs{gap:20px}.intro .copy .callout{margin-top:24px}}
+
+.intro .split>.reveal:first-child{display:flex;flex-direction:column}.intro .signal-card{flex:1}
+/* Align the upper copy with the Talk heading. */
+@media(min-width:801px){.intro .copy{padding-top:61.9px}}
+/* Give the top navigation links more space. */
+@media(min-width:1101px){.nav-links{gap:20px}}
+@media(min-width:801px) and (max-width:1100px){.nav-links{gap:12px;font-size:20px}.nav-links a{padding-left:7px;padding-right:7px}}
