@@ -105,3 +105,36 @@ body{font-size:20px}
 /* Give the top navigation links more space. */
 @media(min-width:1101px){.nav-links{gap:20px}}
 @media(min-width:801px) and (max-width:1100px){.nav-links{gap:12px;font-size:20px}.nav-links a{padding-left:7px;padding-right:7px}}
+
+/* Fit the opening content and its bottom caption within the first viewport. */
+.hero{min-height:100svh;padding-top:100px}
+.hero-inner{min-height:calc(100svh - 100px);padding-bottom:64px}
+.hero .eyebrow{margin:0 0 18px}
+.hero h1{font-size:clamp(52px,min(6.5vw,10.4svh),94px);margin:0 0 24px}
+.hero-buttons{margin:24px 0 0}
+.hero-bottom{bottom:22px}
+.hero .hero-visual{top:calc(50% - 70px);transform:translateY(-50%)}
+@media(min-width:801px) and (max-height:720px){.hero{padding-top:80px}.hero-inner{min-height:calc(100svh - 80px);padding-bottom:54px}.hero h1{font-size:clamp(46px,8.8svh,68px);margin-bottom:18px}.hero .eyebrow{font-size:18px;margin-bottom:14px}.hero-buttons{gap:10px;margin-top:20px}.hero-buttons .btn{min-height:52px;padding-top:10px;padding-bottom:10px}.hero .hero-visual{top:calc(50% - 60px);width:360px;height:360px}}
+@media(max-width:800px){.hero{padding-top:80px;min-height:100svh}.hero-inner{min-height:calc(100svh - 80px);padding-bottom:50px}.hero .eyebrow{font-size:16px;margin-bottom:12px}.hero h1{font-size:clamp(36px,8.8vw,62px);margin-bottom:18px}.hero-buttons{gap:9px;margin-top:20px}.hero-buttons .btn{min-height:52px;padding-top:10px;padding-bottom:10px}.hero-bottom{bottom:16px}}
+/* Lower the opening title and actions while keeping the caption anchored. */
+.hero .hero-copy{padding-top:32px}
+@media(min-width:801px) and (max-height:720px){.hero .hero-copy{padding-top:20px}}
+@media(max-width:800px){.hero .hero-copy{padding-top:20px}}
+/* More space above the opening title, and extra separation before the actions. */
+.hero .hero-copy{padding-top:48px}
+.hero .hero-buttons{margin-top:56px}
+@media(min-width:801px) and (max-height:800px){.hero .hero-copy{padding-top:44px}.hero .hero-buttons{margin-top:40px}}
+@media(min-width:801px) and (max-height:720px){.hero .hero-copy{padding-top:32px}.hero .hero-buttons{margin-top:44px}}
+@media(max-width:800px){.hero .hero-copy{padding-top:32px}.hero .hero-buttons{margin-top:44px}}
+/* Move only the opening actions slightly lower. */
+.hero .hero-buttons{position:relative;top:12px}
+
+/* One clear heading per section, without numbered eyebrow labels. */
+.section h2{font-size:clamp(36px,4vw,56px);line-height:1.15;letter-spacing:-.04em;white-space:normal}
+.section h2 em,.tracks .section-top h2 em{font:inherit;display:inline;margin:0;color:var(--cyan)}
+.section-top{margin-bottom:36px}
+.intro h2{font-size:clamp(30px,3.1vw,46px);white-space:nowrap}
+.intro .copy{padding-top:0}
+.people-group-title{font-size:clamp(36px,4vw,56px)!important;line-height:1.15;letter-spacing:-.04em}
+.people-grid .people-group-title:first-child{margin-top:0!important}
+@media(max-width:800px){.section h2{font-size:36px}.intro h2{font-size:clamp(27px,7vw,40px)}.section-top{margin-bottom:28px}.intro .copy{padding-top:0}.people-group-title{font-size:36px!important}}
