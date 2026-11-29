@@ -138,3 +138,47 @@ body{font-size:20px}
 .people-group-title{font-size:clamp(36px,4vw,56px)!important;line-height:1.15;letter-spacing:-.04em}
 .people-grid .people-group-title:first-child{margin-top:0!important}
 @media(max-width:800px){.section h2{font-size:36px}.intro h2{font-size:clamp(27px,7vw,40px)}.section-top{margin-bottom:28px}.intro .copy{padding-top:0}.people-group-title{font-size:36px!important}}
+
+/* Verified external resources and clearly separated conference / challenge milestones. */
+#paper-submission{scroll-margin-top:110px}
+.submission-note,.schedule-note{font-size:18px;line-height:1.7;color:var(--muted);margin:24px 0}
+.submission-note a,.schedule-note a,.news-item p a{color:#087f92;text-decoration:underline;text-underline-offset:3px}
+.news-status{font:500 13px 'Space Grotesk',Arial,sans-serif;color:var(--muted)}
+.schedule-group{font:600 26px/1.35 'Space Grotesk',Arial,sans-serif;margin:38px 0 24px;color:var(--ink)}
+.organizer-note{padding-top:22px;border-top:1px solid var(--line)}
+.timeline-row time{min-width:0}
+@media(max-width:800px){.submission-note,.schedule-note{font-size:16px}.schedule-group{font-size:23px}.news-meta{gap:12px;flex-wrap:wrap}.timeline-row time{font-size:14px}}
+
+/* Distinguish organizer proposals from confirmed conference milestones. */
+.timeline-row h3{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px}
+.date-badge{display:inline-block;flex:0 0 auto;font:600 13px/1.4 'DM Sans',Arial,sans-serif;letter-spacing:.02em;padding:4px 10px;border-radius:5px;vertical-align:middle}
+.date-badge.tentative{background:#fff2df;color:#83500b;border:1px solid #edd0a1}
+.date-badge.official{background:#e6f5f2;color:#216357;border:1px solid #b9ded4}
+.timeline-row time{line-height:1.5}
+@media(max-width:800px){.date-badge{font-size:12px;padding:4px 8px}.timeline-row h3{gap:8px 10px}}
+
+/* A concise participant calendar: one chronological list, no internal stages. */
+.schedule .section-top{margin-bottom:24px}
+.schedule .compact-date-note{margin:0 0 26px;max-width:1000px;font-size:17px}
+.schedule .timeline-row{grid-template-columns:180px minmax(0,1fr);gap:28px;padding:18px 0 18px 30px;align-items:center}
+.schedule .timeline-row:before{top:28px}
+.schedule .timeline-row time{font-size:17px;white-space:nowrap;line-height:1.6}
+.schedule .timeline-row time b{font-size:14px;font-weight:400;margin-left:6px}
+.schedule .timeline-row h3{font-size:22px;line-height:1.4;margin:0}
+@media(max-width:800px){.schedule .compact-date-note{font-size:16px}.schedule .timeline-row{grid-template-columns:94px minmax(0,1fr);gap:16px;padding:18px 0 18px 20px}.schedule .timeline-row time{font-size:14px;white-space:normal}.schedule .timeline-row time b{display:block;margin-left:0}.schedule .timeline-row h3{font-size:20px}.schedule .timeline-row:before{top:26px}}
+
+/* A larger paper submission call to action and live date-based progress. */
+.submit-row{min-height:190px;padding:42px 40px!important;gap:36px}
+.submit-row b{font-size:32px;line-height:1.3}
+.submit-row small{margin-top:12px;font-size:18px}
+.submit-row .btn{font-size:26px;min-width:240px;min-height:78px;justify-content:center;padding:20px 30px}
+.schedule-progress{display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px;padding:16px 20px;margin-bottom:24px;background:#eff8f8;border:1px solid #d7e9e9;border-radius:9px}
+.schedule-progress>span{font-size:15px;color:var(--muted)}
+.schedule-progress strong{font-size:18px;color:#087e8e}
+.schedule-progress small{font-size:14px;color:var(--muted);margin-left:auto}
+.date-badge.upcoming{background:#f0f3f6;color:#617080;border:1px solid #dfe5ea}
+.date-badge.next,.date-badge.today{background:#dff3f3;color:#086f7d;border:1px solid #a7d8dc}
+.date-badge.passed{background:#f3f5f6;color:#74808a;border:1px solid #e1e6e9}
+.schedule .timeline-row[data-progress="next"],.schedule .timeline-row[data-progress="today"]{background:linear-gradient(90deg,#ecf9f9,transparent);border-radius:0 10px 10px 0}
+.schedule .timeline-row[data-progress="next"]:before,.schedule .timeline-row[data-progress="today"]:before{background:var(--cyan);box-shadow:0 0 0 4px #0ba9bd18}
+@media(max-width:800px){.submit-row{min-height:0;padding:28px!important;gap:24px}.submit-row b{font-size:27px}.submit-row small{font-size:16px}.submit-row .btn{font-size:25px;width:100%;min-width:0;min-height:72px;margin-top:24px}.schedule-progress small{margin-left:0;width:100%}}

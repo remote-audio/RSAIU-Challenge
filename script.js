@@ -36,3 +36,35 @@ document.querySelectorAll('.person img').forEach((image) => {
     image.replaceWith(placeholder);
   });
 });
+
+// Date-based schedule progress; compare dates in Anywhere on Earth (UTC-12).
+function updateScheduleProgress(now = new Date()) {
+  const today = new Date(now.getTime() - 12 * 60 * 60 * 1000).toISOString().slice(0, 10);
+  const rows = [...document.querySelectorAll('#schedule .timeline-row')];
+  let nextFound = false;
+  rows.forEach(row => {
+    const date = row.querySelector('time').dateTime;
+    let state;
+    if (date < today) state = 'passed';
+    else if (date === today) { state = 'today'; nextFound = true; }
+    else if (!nextFound) { state = 'next'; nextFound = true; }
+    else state = 'upcoming';
+    row.dataset.progress = state;
+    const badge = row.querySelector('.date-badge');
+    badge.className = 'date-badge ' + state;
+    badge.textContent = { passed: 'Passed', today: 'Today', next: 'Next', upcoming: 'Upcoming' }[state];
+    badge.title = row.dataset.source === 'tentative' ? 'Provisional competition date' : 'ICME conference date';
+  });
+  let phase = 'Preparation';
+  if (today >= '2027-01-18') phase = 'Challenge open';
+  if (today >= '2027-02-01') phase = 'Evaluation open';
+  if (today > '2027-04-01') phase = 'Paper preparation';
+  if (today > '2027-04-15') phase = 'Paper review';
+  if (today >= '2027-05-12') phase = 'Camera-ready preparation';
+  if (today > '2027-05-20') phase = 'Author registration';
+  if (today > '2027-05-31') phase = 'Submission period ended';
+  const label = document.querySelector('#schedule-phase');
+  if (label) label.textContent = phase;
+}
+updateScheduleProgress();
+setInterval(updateScheduleProgress, 60 * 1000);
